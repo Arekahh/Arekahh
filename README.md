@@ -34,7 +34,8 @@ Umur 19, masih pemula banget di dunia ngoding. Aku belajar C++ dasar dan suka vi
 
 
 ## 📫 Connect
-
---
+<!--https://www.youtube.com/@arekaKesetrum-->
+https://x.com/arekakesetrum
+https://www.instagram.com/arekakesetrum/
 
 <sub>Belajar pelan-pelan, yang penting konsisten. ✨</sub>
