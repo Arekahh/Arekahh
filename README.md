@@ -8,13 +8,13 @@
 
 </div>
 
-## 👋 Hai, gue Areka
+## 👋 Hai, aku Areka
 
-Umur 19, masih pemula banget di dunia ngoding. Gue belajar C++ dasar dan suka vibe coding bareng AI. Repo ini jadi catatan perjalanan gue: dari "cuma bisa dikit" jadi "lumayan bisa".
+Umur 19, masih pemula banget di dunia ngoding. Aku belajar C++ dasar dan suka vibe coding bareng AI (skill issue btw). Repo ini jadi catatan perjalananku dari "cuma bisa dikit" jadi "lumayan bisa".
 
 ## 🎯 Lagi Fokus
 
-- Belajar dasar C++ (variabel, loop, fungsi, array)
+- Belajar dasar C++, JS, dan Python
 - Ngerti kode yang dihasilkan AI, bukan cuma copy-paste
 - Rajin commit supaya GitHub tetap aktif
 
@@ -35,14 +35,10 @@ Umur 19, masih pemula banget di dunia ngoding. Gue belajar C++ dasar dan suka vi
 ## 📊 GitHub Activity
 
 <!-- Ganti USERNAME dengan username GitHub lo -->
-![Stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=transparent)
+![Stats](https://github-readme-stats.vercel.app/api?aArekahh=Arekahh&show_icons=true&theme=transparent)
 
 ## 📫 Connect
 
-<!-- Isi kalau udah punya, hapus yang nggak perlu -->
-<!-- - GitHub: https://github.com/USERNAME -->
-<!-- - Instagram: https://instagram.com/... -->
-
----
+--
 
 <sub>Belajar pelan-pelan, yang penting konsisten. ✨</sub>
