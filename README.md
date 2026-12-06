@@ -32,10 +32,6 @@ Umur 19, masih pemula banget di dunia ngoding. Aku belajar C++ dasar dan suka vi
 ![Git](https://img.shields.io/badge/Git-learning-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-active-181717?logo=github&logoColor=white)
 
-## 📊 GitHub Activity
-
-<!-- Ganti USERNAME dengan username GitHub lo -->
-![Stats](https://github-readme-stats.vercel.app/api?aArekahh=Arekahh&show_icons=true&theme=transparent)
 
 ## 📫 Connect
 
